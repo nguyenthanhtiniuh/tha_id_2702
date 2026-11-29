@@ -23,61 +23,61 @@
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>test_I15_CHAY_TS_DUONGTHANG_HESO.sql</FullPath>
+          <FullPath>02_Scripts_Adhoc\Check_DoiSoat\I15_test_CHAY_TS_DUONGTHANG_HESO.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_Asset_Adjust_AccountMapping_B10.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_Asset_Adjust_AccountMapping_B10.sql</FullPath>
+          <FullPath>01_Database_Objects\02_KeToan\TaiSan_CCDC\usp_Asset_Adjust_AccountMapping_B10.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_B20_ConvertCodeAsset.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_B20_ConvertCodeAsset.sql</FullPath>
+          <FullPath>01_Database_Objects\02_KeToan\TaiSan_CCDC\usp_B20_ConvertCodeAsset.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_B30AssetDoc_AllocAssetDepreciation.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_B30AssetDoc_AllocAssetDepreciation.sql</FullPath>
+          <FullPath>01_Database_Objects\02_KeToan\TaiSan_CCDC\usp_B30AssetDoc_AllocAssetDepreciation.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_B30AssetDoc_CalcDepreciation.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_B30AssetDoc_CalcDepreciation.sql</FullPath>
+          <FullPath>01_Database_Objects\02_KeToan\TaiSan_CCDC\usp_B30AssetDoc_CalcDepreciation.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_B30AssetDoc_CalDepreciation1.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_B30AssetDoc_CalDepreciation1.sql</FullPath>
+          <FullPath>01_Database_Objects\02_KeToan\TaiSan_CCDC\usp_B30AssetDoc_CalDepreciation1.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_B30AssetDoc_CalDepreciation3.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_B30AssetDoc_CalDepreciation3.sql</FullPath>
+          <FullPath>01_Database_Objects\02_KeToan\TaiSan_CCDC\usp_B30AssetDoc_CalDepreciation3.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_ConvertDataThaco_FromB7_Asset.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_ConvertDataThaco_FromB7_Asset.sql</FullPath>
+          <FullPath>01_Database_Objects\02_KeToan\TaiSan_CCDC\usp_ConvertDataThaco_FromB7_Asset.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_TINNT_AddColums.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_TINNT_AddColums.sql</FullPath>
+          <FullPath>01_Database_Objects\00_System_Core\usp_TINNT_AddColums.sql</FullPath>
         </FileNode>
         <FileNode Name="usp_TINNT_check_DefaultValue_Table.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:112.109.94.194,7435:False:bravodev_b10thacoid</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>112.109.94.194,7435</AssociatedConnSrvName>
           <AssociatedConnUserName>bravodev_b10thacoid</AssociatedConnUserName>
-          <FullPath>usp_TINNT_check_DefaultValue_Table.sql</FullPath>
+          <FullPath>01_Database_Objects\00_System_Core\usp_TINNT_check_DefaultValue_Table.sql</FullPath>
         </FileNode>
       </Items>
     </LogicalFolder>
