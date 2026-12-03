@@ -1,0 +1,10 @@
+SELECT * FROM b20item WHERE code ='4202100471'
+SELECT * FROM b20product WHERE code ='4202100471'
+
+
+SELECT * FROM b20iteminfo WHERE itemid =1857241
+
+SELECT * FROM b20item WHERE id = 1857241
+
+--
+SELECT * FROM b20product WHERE id  ='6763598'

@@ -6,7 +6,7 @@ GO
 --Báo cáo lợi nhuận gộp theo sản phẩm, theo nhóm, theo dòng
 --Gross profit report by product, by group, by line
 */
-ALTER PROCEDURE dbo.usp_Gross_profit_report_byproduct_bygroup_byline
+CREATE OR ALTER PROCEDURE dbo.usp_Gross_profit_report_byproduct_bygroup_byline_test 
     @_DocDate1 DATE = NULL
   , @_DocDate2 DATE = NULL
   , @_DocDatePlan2 DATE = NULL
@@ -367,6 +367,14 @@ BEGIN
         SET ExpenditureType = 'DT'
         WHERE ExpenditureType = ''
     END
+
+	--chỉ lấy mã sp cho doanh thu
+    UPDATE C
+    SET C.ProductId = inf.ProductId
+    FROM #CtTmpGeneralLedger   AS C
+        INNER JOIN b20iteminfo AS inf
+            ON C.ItemId = inf.ItemId
+
     DECLARE @_Key_GV NVARCHAR(MAX) = ''
     BEGIN
         DROP TABLE IF EXISTS #ZGV
@@ -422,6 +430,9 @@ BEGIN
                                                  , @_BizDocName = 'vB30ZQTCostFactorStage'
                                                  , @_PrintExec = 1
                                                  , @_BranchReportId = @_BranchReportId;
+
+         
+
         UPDATE #ZGV
         SET ExpenditureType = 'GV'
           , Value_ = ISNULL(ZAmount, 0) + ISNULL(ZAmount2, 0)
@@ -434,11 +445,11 @@ BEGIN
       , ProductGroupId = NULL
       , ProductClassId = NULL
       , ProductLevelId = NULL
-    UPDATE C
-    SET C.ProductId = inf.ProductId
-    FROM #CtTmpGeneralLedger   AS C
-        INNER JOIN b20iteminfo AS inf
-            ON C.ItemId = inf.ItemId
+
+
+
+
+
     EXEC dbo.usp_sys_Update_Col_By_List_Cats @_CtTmp = '#CtTmpGeneralLedger'
                                            , @_List_Cats = 'Product'
                                            , @_SetString_Other = ',kq.ProductLevelId = Product.ProductLevelId,kq.ProductClassId = Product.ProductClassId,kq.ProductGroupId = Product.ProductGroupId,kq.ProductLineId =  Product.ProductLineId ,kq.Unit = Product.Unit'
@@ -805,16 +816,16 @@ GO
 
 
 SET DATEFORMAT DMY
-EXEC usp_Gross_profit_report_byproduct_bygroup_byline @_DocDate1 = '01/01/2026 00:00:00.000'
-                                                    , @_DocDate2 = '01/12/2026 00:00:00.000'
-                                                    , @_Account_511 = '511,521'
-                                                    , @_Account_632 = '632'
-                                                    , @_BranchCode = 'I09'
-                                                    , @_nUserId = 1213
-                                                    , @_LangId = 0
-                                                    , @_CurrencyCode0 = 'VND'
-                                                    , @_IsRound = 0
-                                                    , @_RepId1 = 'I040000071'
-                                                    , @_StrTime = '00:00:06'
-                                                    , @_IsGetPlan = 0
-                                                    , @_Type_REP_RevenuePlanPN = 'Product'
+EXEC usp_Gross_profit_report_byproduct_bygroup_byline_test @_DocDate1 = '01/10/2026 00:00:00.000'
+                                                         , @_DocDate2 = '31/10/2026 00:00:00.000'
+                                                         , @_Account_511 = '511,521'
+                                                         , @_Account_632 = '632'
+                                                         , @_BranchCode = 'I04'
+                                                         , @_nUserId = 1213
+                                                         , @_LangId = 0
+                                                         , @_CurrencyCode0 = 'VND'
+                                                         , @_IsRound = 0
+                                                         , @_RepId1 = 'I040000071'
+                                                         , @_StrTime = '00:00:06'
+                                                         , @_IsGetPlan = 0
+                                                         , @_Type_REP_RevenuePlanPN = 'Product'
